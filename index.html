@@ -9,6 +9,7 @@
 <meta property="og:title" content="Lucas Dias">
 <meta property="og:description" content="Redes, infraestrutura, cibersegurança e educação em tecnologia.">
 <meta property="og:url" content="https://prof-lcdiasq.github.io/">
+<meta property="og:image" content="https://prof-lcdiasq.github.io/lucas-dias.jpg">
 <meta property="og:locale" content="pt_BR">
 <link rel="canonical" href="https://prof-lcdiasq.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231557C0'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='bold' text-anchor='middle' fill='white'%3ELD%3C/text%3E%3C/svg%3E">
@@ -34,7 +35,7 @@ h1{font-size:clamp(3rem,7vw,5rem);line-height:1;letter-spacing:-.03em;margin:0 0
 .actions{display:flex;flex-wrap:wrap;gap:.75rem}
 .btn{display:inline-block;padding:.75rem 1.4rem;border-radius:6px;font-weight:600;text-decoration:none;background:#fff;color:#0A2350;border:1px solid #fff}
 .btn:hover{background:#DCE9FC}.btn.alt{background:none;color:#fff;border-color:#6E90C9}.btn.alt:hover{background:#17386F}
-.net{width:100%;height:auto;display:block}.net path{stroke:#3F6CB5;stroke-width:1.5;fill:none}.net circle{fill:#0A2350;stroke:#6FA8FF;stroke-width:2}.net .on{fill:#3B82F6;stroke:#BBD6FF}
+.portrait{position:relative;justify-self:end;width:min(100%,21rem)}.portrait img{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 70%;border-radius:8px}
 section{padding:4.5rem 0}section:nth-of-type(even){background:var(--alt)}
 h2{font-size:clamp(1.75rem,3.5vw,2.25rem);line-height:1.2;letter-spacing:-.015em;margin:0 0 2rem;color:var(--head)}
 h3{font-size:1.2rem;line-height:1.35;margin:0 0 .4rem;color:var(--head)}
@@ -53,11 +54,11 @@ p{margin:0 0 .75rem;max-width:42rem}p:last-child{margin-bottom:0}
 .certs li span{color:var(--muted);font-variant-numeric:tabular-nums}
 .edu{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}.edu p{color:var(--muted)}
 footer{background:var(--deep);color:#D3E2F8;padding:4rem 0}footer h2{color:#fff;margin-bottom:.75rem}footer p{margin-bottom:1.75rem}
-@media(max-width:56rem){.hero .wrap{grid-template-columns:1fr;padding-block:3.5rem}.net{display:none}.jobs,.certs{grid-template-columns:1fr;gap:2rem}}
+@media(max-width:56rem){.hero .wrap{grid-template-columns:1fr;padding-block:2.5rem 3.5rem;gap:1.75rem}.portrait{justify-self:start;order:-1;width:11rem}.portrait img{aspect-ratio:1;object-position:50% 35%}.jobs,.certs{grid-template-columns:1fr;gap:2rem}}
 @media(max-width:44rem){.projects,.edu{grid-template-columns:1fr}.know>div{grid-template-columns:1fr}section{padding:3.25rem 0}.project{padding:1.35rem}
 .bar{position:static}.bar .wrap{flex-direction:column;align-items:flex-start;gap:0;padding-block:.75rem}.bar ul{flex-wrap:wrap;gap:0 1.25rem}html{scroll-padding-top:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.bar,.net,.actions{display:none}.hero,footer{background:none;color:#000}.lead,footer h2{color:#000}section{padding:1rem 0}.project{break-inside:avoid}}
+@media print{.bar,.actions{display:none}.hero,footer{background:none;color:#000}.lead,footer h2{color:#000}section{padding:1rem 0}.project{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -70,7 +71,7 @@ footer{background:var(--deep);color:#D3E2F8;padding:4rem 0}footer h2{color:#fff;
 <div><h1>Lucas Dias</h1>
 <p class="lead">Analista de redes, infraestrutura e cibersegurança. Professor e coordenador de Engenharia de Software e Inteligência Artificial.</p>
 <div class="actions"><a class="btn" href="#projetos">Ver projetos</a><a class="btn alt" href="https://www.linkedin.com/in/lucasdiasq/">LinkedIn</a></div></div>
-<svg class="net" viewBox="0 0 440 340" aria-hidden="true"><path d="M220 50L110 135M220 50L330 135M110 135H330M110 135L45 250M110 135L145 280M330 135L295 280M330 135L395 250M110 135L295 280M330 135L145 280"/><circle class="on" cx="220" cy="50" r="22"/><circle class="on" cx="110" cy="135" r="17"/><circle class="on" cx="330" cy="135" r="17"/><circle cx="45" cy="250" r="12"/><circle cx="145" cy="280" r="12"/><circle cx="295" cy="280" r="12"/><circle cx="395" cy="250" r="12"/></svg>
+<div class="portrait"><img src="lucas-dias.jpg" width="720" height="960" alt="Lucas Dias, de boina cinza e camisa azul-marinho, sorrindo"></div>
 </div></header>
 <main id="conteudo">
 <section id="experiencia"><div class="wrap"><h2>Experiência</h2><div class="jobs">
