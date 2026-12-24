@@ -11,87 +11,105 @@
 <meta property="og:url" content="https://prof-lcdiasq.github.io/">
 <meta property="og:locale" content="pt_BR">
 <link rel="canonical" href="https://prof-lcdiasq.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2317365D'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='bold' text-anchor='middle' fill='white'%3ELD%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231557C0'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='bold' text-anchor='middle' fill='white'%3ELD%3C/text%3E%3C/svg%3E">
 <style>
-:root{color-scheme:light dark;--bg:#F8FAFC;--text:#1B2A3D;--muted:#526075;--line:#D5DEE8;--link:#176B87;--head:#17365D}
-@media(prefers-color-scheme:dark){:root{--bg:#0E1826;--text:#E3EAF2;--muted:#A3B1C2;--line:#2A3A4E;--link:#5CC6CF;--head:#E3EAF2}}
+:root{color-scheme:light dark;--bg:#fff;--alt:#F1F6FD;--card:#fff;--text:#14233A;--muted:#4C5D75;--line:#D3DFEE;--blue:#1557C0;--head:#0B2A5B;--btn:#1557C0;--deep:#0A2350}
+@media(prefers-color-scheme:dark){:root{--bg:#0A1424;--alt:#0F1C31;--card:#13233C;--text:#E4ECF7;--muted:#A5B5CB;--line:#263A58;--blue:#7DB2FF;--head:#EDF3FC;--deep:#0A2350}}
 *{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
 body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.65 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
-.wrap{max-width:60rem;margin:0 auto;padding:0 1.5rem}
-a{color:var(--link);text-underline-offset:.2em}
-a:focus-visible{outline:3px solid #00A6A6;outline-offset:3px;border-radius:2px}
-.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;color:#17365D;padding:.5rem 1rem}
-header{background:#17365D;color:#fff;padding:4.5rem 0 3.5rem}
-h1{font-size:clamp(2.75rem,8vw,4.5rem);line-height:1.05;letter-spacing:-.025em;margin:0 0 1rem;font-weight:700}
-.lead{font-size:clamp(1.15rem,2.6vw,1.4rem);line-height:1.5;max-width:42rem;margin:0 0 2rem;color:#DCE6F0}
-.links{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;margin:0;padding:0;list-style:none}
-header a{color:#fff;display:inline-block;padding:.4rem 0;font-weight:600;text-decoration-color:#00A6A6;text-decoration-thickness:2px}
-section{display:grid;grid-template-columns:13rem 1fr;gap:1rem 2.5rem;padding:3rem 0;border-bottom:1px solid var(--line)}
-h2{font-size:1.3rem;line-height:1.3;margin:0;color:var(--head)}
-h3{font-size:1.15rem;line-height:1.4;margin:0 0 .25rem}
-p{margin:0 0 .75rem;max-width:40rem}
-.item+.item{margin-top:2rem}
-.item p:last-child,section p:last-child{margin-bottom:0}
-dl{margin:0}dt{font-weight:600}dd{margin:0 0 1.1rem;color:var(--muted);max-width:40rem}dd:last-child{margin-bottom:0}
-.help{border:1px solid var(--line);border-radius:6px;padding:.75rem 1rem}
-table{width:100%;border-collapse:collapse;margin-bottom:1rem}
-th,td{text-align:left;padding:.6rem .75rem .6rem 0;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:.95rem;color:var(--muted);font-weight:600}td:last-child,th:last-child{text-align:right;padding-right:0;font-variant-numeric:tabular-nums}
-footer.wrap{padding:2rem 1.5rem 3rem;color:var(--muted)}
-@media(max-width:44rem){section{grid-template-columns:1fr;padding:2.25rem 0}header{padding:3rem 0 2.5rem}}
-@media print{header{background:none;color:#000;padding:0 0 1rem}header a,.lead{color:#000}section{padding:1rem 0;break-inside:avoid}}
+.wrap{width:100%;max-width:70rem;margin:0 auto;padding-inline:1.5rem}
+a{color:var(--blue);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid #5BA0FF;outline-offset:3px;border-radius:3px}
+.skip{position:absolute;left:-999px;z-index:9}.skip:focus{left:1rem;top:1rem;background:#fff;color:#0A2350;padding:.5rem 1rem}
+.bar{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;border-bottom:1px solid #24447C}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:3.75rem}
+.bar a{color:#fff;text-decoration:none}.name{font-weight:700;font-size:1.1rem;white-space:nowrap}
+.bar ul{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0}
+.bar li a{display:block;padding:.6rem 0;color:#D3E2F8}.bar li a:hover{color:#fff;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.45em}
+.hero{background:var(--deep);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:3rem;padding-block:5rem 5.5rem}
+h1{font-size:clamp(3rem,7vw,5rem);line-height:1;letter-spacing:-.03em;margin:0 0 1.25rem;text-wrap:balance}
+.lead{font-size:clamp(1.15rem,2.2vw,1.35rem);line-height:1.55;color:#D3E2F8;margin:0 0 2rem;max-width:36rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:6px;font-weight:600;text-decoration:none;background:#fff;color:#0A2350;border:1px solid #fff}
+.btn:hover{background:#DCE9FC}.btn.alt{background:none;color:#fff;border-color:#6E90C9}.btn.alt:hover{background:#17386F}
+.net{width:100%;height:auto;display:block}.net path{stroke:#3F6CB5;stroke-width:1.5;fill:none}.net circle{fill:#0A2350;stroke:#6FA8FF;stroke-width:2}.net .on{fill:#3B82F6;stroke:#BBD6FF}
+section{padding:4.5rem 0}section:nth-of-type(even){background:var(--alt)}
+h2{font-size:clamp(1.75rem,3.5vw,2.25rem);line-height:1.2;letter-spacing:-.015em;margin:0 0 2rem;color:var(--head)}
+h3{font-size:1.2rem;line-height:1.35;margin:0 0 .4rem;color:var(--head)}
+p{margin:0 0 .75rem;max-width:42rem}p:last-child{margin-bottom:0}
+.jobs{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}.jobs>div{border-top:3px solid var(--blue);padding-top:1.1rem}
+.jobs p,.know dd{color:var(--muted)}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.project{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:1.75rem;display:flex;flex-direction:column}
+.project h3{font-size:1.4rem;margin:0}.role{color:var(--blue);font-weight:600;margin-bottom:.9rem}
+.go{margin-top:auto;padding-top:.75rem;display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;font-weight:600}
+.help{background:var(--alt);border-radius:6px;padding:.7rem .9rem;font-size:1rem}
+.know{margin:0}.know>div{display:grid;grid-template-columns:18rem 1fr;gap:.25rem 2rem;padding:1.1rem 0;border-top:1px solid var(--line)}
+.know>div:last-child{border-bottom:1px solid var(--line)}dt{font-weight:600}dd{margin:0}
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;margin-bottom:2rem}
+.certs ul{list-style:none;margin:0;padding:0}.certs li{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-top:1px solid var(--line)}
+.certs li span{color:var(--muted);font-variant-numeric:tabular-nums}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}.edu p{color:var(--muted)}
+footer{background:var(--deep);color:#D3E2F8;padding:4rem 0}footer h2{color:#fff;margin-bottom:.75rem}footer p{margin-bottom:1.75rem}
+@media(max-width:56rem){.hero .wrap{grid-template-columns:1fr;padding-block:3.5rem}.net{display:none}.jobs,.certs{grid-template-columns:1fr;gap:2rem}}
+@media(max-width:44rem){.projects,.edu{grid-template-columns:1fr}.know>div{grid-template-columns:1fr}section{padding:3.25rem 0}.project{padding:1.35rem}
+.bar{position:static}.bar .wrap{flex-direction:column;align-items:flex-start;gap:0;padding-block:.75rem}.bar ul{flex-wrap:wrap;gap:0 1.25rem}html{scroll-padding-top:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.bar,.net,.actions{display:none}.hero,footer{background:none;color:#000}.lead,footer h2{color:#000}section{padding:1rem 0}.project{break-inside:avoid}}
 </style>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
-<header><div class="wrap">
-<h1>Lucas Dias</h1>
+<div class="bar"><nav class="wrap" aria-label="Principal">
+<a class="name" href="#inicio">Lucas Dias</a>
+<ul><li><a href="#experiencia">Experiência</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#conhecimentos">Conhecimentos</a></li><li><a href="#certificacoes">Certificações</a></li><li><a href="#contato">Contato</a></li></ul>
+</nav></div>
+<header class="hero" id="inicio"><div class="wrap">
+<div><h1>Lucas Dias</h1>
 <p class="lead">Analista de redes, infraestrutura e cibersegurança. Professor e coordenador de Engenharia de Software e Inteligência Artificial.</p>
-<ul class="links">
-<li><a href="https://www.linkedin.com/in/lucasdiasq/">LinkedIn</a></li>
-<li><a href="https://github.com/prof-lcdiasq">GitHub</a></li>
-<li><a href="https://busca-cv-lattes.cnpq.br/curriculo/5485725329775669">Currículo Lattes</a></li>
-<li><a href="https://www.credly.com/users/lucas-queiroz.5204c0fe/badges/credly">Credly</a></li>
-</ul>
+<div class="actions"><a class="btn" href="#projetos">Ver projetos</a><a class="btn alt" href="https://www.linkedin.com/in/lucasdiasq/">LinkedIn</a></div></div>
+<svg class="net" viewBox="0 0 440 340" aria-hidden="true"><path d="M220 50L110 135M220 50L330 135M110 135H330M110 135L45 250M110 135L145 280M330 135L295 280M330 135L395 250M110 135L295 280M330 135L145 280"/><circle class="on" cx="220" cy="50" r="22"/><circle class="on" cx="110" cy="135" r="17"/><circle class="on" cx="330" cy="135" r="17"/><circle cx="45" cy="250" r="12"/><circle cx="145" cy="280" r="12"/><circle cx="295" cy="280" r="12"/><circle cx="395" cy="250" r="12"/></svg>
 </div></header>
-<main id="conteudo" class="wrap">
-<section><h2>Experiência</h2><div>
-<div class="item"><h3>Defensoria Pública do Estado do Tocantins</h3><p>Analista de redes, infraestrutura e cibersegurança.</p></div>
-<div class="item"><h3>UniCatólica do Tocantins</h3><p>Coordenador dos cursos de Engenharia de Software e de Tecnologia em Inteligência Artificial.</p></div>
-<div class="item"><h3>Docência em tecnologia</h3><p>Ensino de redes, infraestrutura, cibersegurança e cloud, com laboratórios práticos.</p></div>
-</div></section>
-<section><h2>Projetos e iniciativas</h2><div>
-<div class="item"><h3><a href="https://despertemulher.org/">Desperte Mulher</a></h3>
-<p>Ferramenta gratuita e anônima de análise de risco para mulheres em situação de violência doméstica. Participo na coordenação acadêmica e no desenvolvimento do projeto.</p>
-<p class="help">Em caso de violência, ligue <a href="tel:180">180</a>, a Central de Atendimento à Mulher. Em emergência, ligue <a href="tel:190">190</a>.</p></div>
-<div class="item"><h3>Comunidade LabsNet</h3>
-<p>Comunidade que criei para compartilhar conhecimento sobre tecnologia. Participe pelo <a href="https://t.me/labsnet_comunidade">Telegram</a> e pelo <a href="https://www.youtube.com/@labstnet-to">YouTube</a>.</p></div>
-<div class="item"><h3><a href="https://hackarun.com.br/">HackaRun</a></h3><p>Sou idealizador e coordenador do HackaRun, competição de tecnologia, inovação e empreendedorismo em que as equipes cumprem missões e desenvolvem uma solução tecnológica. A primeira edição ocorreu de 11 a 14 de novembro de 2026, em Palmas, realizada pelos cursos de Engenharia de Software e Inteligência Artificial da UniCatólica. A Liga Acadêmica de Engenharia de Software e Inteligência Artificial (LAES) participou da coordenação sob minha orientação.</p></div>
-<div class="item"><h3><a href="https://desafioxis.com.br/">Desafio X</a></h3><p>Plataforma digital da UniCatólica em que equipes de estudantes desenvolvem soluções práticas para desafios ligados aos Objetivos de Desenvolvimento Sustentável (ODS) da ONU. Sou idealizador e supervisor da plataforma, criada em parceria com a UniCatólica.</p></div>
-</div></section>
-<section><h2>Conhecimentos</h2><dl>
-<dt>Redes e infraestrutura</dt><dd>TCP/IP, VLANs, roteamento, DNS, DHCP, Linux e Windows Server</dd>
-<dt>Cibersegurança (Blue Team)</dt><dd>Monitoramento, SIEM, análise de logs, hardening e gestão de acessos</dd>
-<dt>Cloud e automação</dt><dd>AWS, Docker, Git, Bash e Python</dd>
-</dl></section>
-<section><h2>Certificações</h2><div>
-<table><thead><tr><th scope="col">Certificação</th><th scope="col">Emissor</th><th scope="col">Ano</th></tr></thead><tbody>
-<tr><td>CCNA</td><td>Cisco</td><td>2024</td></tr>
-<tr><td>Ethical Hacker</td><td>Cisco</td><td>2025</td></tr>
-<tr><td>CyberOps Associate</td><td>Cisco</td><td>2023</td></tr>
-<tr><td>Fortinet NSE 3 Certified in Cybersecurity</td><td>Fortinet</td><td>2025</td></tr>
-<tr><td>Fortinet Certified Associate Cybersecurity</td><td>Fortinet</td><td>2025</td></tr>
-<tr><td>Fortinet FortiGate 7.4 Operator</td><td>Fortinet</td><td>2025</td></tr>
-<tr><td>AWS Academy Educator</td><td>AWS</td><td>2025</td></tr>
-<tr><td>AWS Academy Graduate – Cloud Foundations</td><td>AWS</td><td>2025</td></tr>
-</tbody></table>
-<p><a href="https://www.credly.com/users/lucas-queiroz.5204c0fe/badges/credly">Ver todas as credenciais no Credly</a></p>
-</div></section>
-<section><h2>Formação</h2><div>
-<div class="item"><h3>Pós-graduação em Telemática</h3><p>Instituto Federal do Tocantins (IFTO)</p></div>
-<div class="item"><h3>Tecnólogo em Redes de Computadores</h3><p>CEULP/ULBRA</p></div>
-</div></section>
+<main id="conteudo">
+<section id="experiencia"><div class="wrap"><h2>Experiência</h2><div class="jobs">
+<div><h3>Defensoria Pública do Estado do Tocantins</h3><p>Analista de redes, infraestrutura e cibersegurança.</p></div>
+<div><h3>UniCatólica do Tocantins</h3><p>Coordenador dos cursos de Engenharia de Software e de Tecnologia em Inteligência Artificial.</p></div>
+<div><h3>Docência em tecnologia</h3><p>Ensino de redes, infraestrutura, cibersegurança e cloud, com laboratórios práticos.</p></div>
+</div></div></section>
+<section id="projetos"><div class="wrap"><h2>Projetos e iniciativas</h2><div class="projects">
+<article class="project"><h3>HackaRun</h3><p class="role">Idealizador e coordenador</p>
+<p>Competição de tecnologia, inovação e empreendedorismo em que as equipes cumprem missões e desenvolvem uma solução tecnológica. A primeira edição ocorreu de 11 a 14 de novembro de 2026, em Palmas, realizada pelos cursos de Engenharia de Software e Inteligência Artificial da UniCatólica.</p>
+<p>A Liga Acadêmica de Engenharia de Software e Inteligência Artificial (LAES) participou da coordenação sob minha orientação.</p>
+<div class="go"><a href="https://hackarun.com.br/">Visitar o HackaRun</a></div></article>
+<article class="project"><h3>Desafio X</h3><p class="role">Idealizador e supervisor</p>
+<p>Plataforma digital em que equipes de estudantes desenvolvem soluções práticas para desafios ligados aos Objetivos de Desenvolvimento Sustentável (ODS) da ONU. Criada em parceria com a UniCatólica.</p>
+<div class="go"><a href="https://desafioxis.com.br/">Visitar o Desafio X</a></div></article>
+<article class="project"><h3>Desperte Mulher</h3><p class="role">Coordenação acadêmica e desenvolvimento</p>
+<p>Ferramenta gratuita e anônima de análise de risco para mulheres em situação de violência doméstica.</p>
+<p class="help">Em caso de violência, ligue <a href="tel:180">180</a>, a Central de Atendimento à Mulher. Em emergência, ligue <a href="tel:190">190</a>.</p>
+<div class="go"><a href="https://despertemulher.org/">Visitar o Desperte Mulher</a></div></article>
+<article class="project"><h3>Comunidade LabsNet</h3><p class="role">Criador</p>
+<p>Comunidade para compartilhar conhecimento sobre redes, infraestrutura, cibersegurança e cloud.</p>
+<div class="go"><a href="https://t.me/labsnet_comunidade">Entrar no Telegram</a><a href="https://www.youtube.com/@labstnet-to">Ver no YouTube</a></div></article>
+</div></div></section>
+<section id="conhecimentos"><div class="wrap"><h2>Conhecimentos</h2><dl class="know">
+<div><dt>Redes e infraestrutura</dt><dd>TCP/IP, VLANs, roteamento, DNS, DHCP, Linux e Windows Server</dd></div>
+<div><dt>Cibersegurança (Blue Team)</dt><dd>Monitoramento, SIEM, análise de logs, hardening e gestão de acessos</dd></div>
+<div><dt>Cloud e automação</dt><dd>AWS, Docker, Git, Bash e Python</dd></div>
+</dl></div></section>
+<section id="certificacoes"><div class="wrap"><h2>Certificações</h2><div class="certs">
+<div><h3>Cisco</h3><ul><li>CCNA <span>2024</span></li><li>Ethical Hacker <span>2025</span></li><li>CyberOps Associate <span>2023</span></li></ul></div>
+<div><h3>Fortinet</h3><ul><li>NSE 3 Certified in Cybersecurity <span>2025</span></li><li>Certified Associate Cybersecurity <span>2025</span></li><li>FortiGate 7.4 Operator <span>2025</span></li></ul></div>
+<div><h3>AWS</h3><ul><li>AWS Academy Educator <span>2025</span></li><li>AWS Academy Graduate – Cloud Foundations <span>2025</span></li></ul></div>
+</div><p><a href="https://www.credly.com/users/lucas-queiroz.5204c0fe/badges/credly">Ver todas as credenciais no Credly</a></p></div></section>
+<section id="formacao"><div class="wrap"><h2>Formação</h2><div class="edu">
+<div><h3>Pós-graduação em Telemática</h3><p>Instituto Federal do Tocantins (IFTO)</p></div>
+<div><h3>Tecnólogo em Redes de Computadores</h3><p>CEULP/ULBRA</p></div>
+</div></div></section>
 </main>
-<footer class="wrap">Para entrar em contato, envie uma mensagem pelo <a href="https://www.linkedin.com/in/lucasdiasq/">LinkedIn</a>.</footer>
+<footer id="contato"><div class="wrap"><h2>Contato</h2><p>Para conversar sobre projetos, aulas ou parcerias, envie uma mensagem pelo LinkedIn.</p>
+<div class="actions"><a class="btn" href="https://www.linkedin.com/in/lucasdiasq/">Falar no LinkedIn</a><a class="btn alt" href="https://github.com/prof-lcdiasq">GitHub</a><a class="btn alt" href="https://busca-cv-lattes.cnpq.br/curriculo/5485725329775669">Currículo Lattes</a></div></div></footer>
 </body>
 </html>
